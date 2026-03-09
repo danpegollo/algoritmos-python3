@@ -1,0 +1,2 @@
+2 - Um comerciante comprou um produto e quer vendê-lo com um lucro de 45% se o valor da compra for menor que R$ 20,00; 
+caso contrário, o lucro será de 30%. Escreva um programa que receba o valor do produto e exiba o valor da venda.
